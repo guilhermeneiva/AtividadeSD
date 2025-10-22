@@ -1,0 +1,5 @@
+O REST é uma arquitetura orientada a recursos, onde as operações são definidas pelos verbos HTTP (GET, POST, etc.) 
+em URLs que representam dados. Já o RPC (Remote Procedure Call) é orientado a ações/funções, permitindo que o cliente 
+invoque procedimentos específicos no servidor, com a função geralmente expressa no endpoint da chamada. Enquanto o REST 
+se beneficia da padronização e das funcionalidades do HTTP, o RPC tende a ser mais flexível, mas exige um conhecimento 
+maior sobre as funções disponíveis no servidor.
